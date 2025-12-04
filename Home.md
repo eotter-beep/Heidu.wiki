@@ -9,3 +9,7 @@
 - Ye: Accept
 
 - Fo: Force something upon someone/thing
+
+- Legul: Legality
+
+- Ulegul: Illegality
